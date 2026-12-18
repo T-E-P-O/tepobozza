@@ -138,7 +138,7 @@ npm run dev
 ### 3. Deploy su Render (onrender.com)
 L'applicazione è distribuita e attiva in ambiente demo su Render all'indirizzo:
 
-> 🌐 **[https://tepo.onrender.com](https://tepo.onrender.com)**
+> 🌐 **[https://tepobozza.onrender.com](https://tepobozza.onrender.com)**
 
 Il repository include il file di specifica `render.yaml` conforme ai Blueprint Infrastructure-as-Code di Render per orchestrare:
 1. Istanza **PostgreSQL gestita** con credenziali sicure e persistenza;
